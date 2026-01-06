@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title>Greetings</title>
+</head>
+<body>
+     <h1>The Greetings Are Displayed according to the current time</h1>
+     <p id="greeting"></p>
+     <script>
+     const time = new Date().getHours();
+     let greeting;
+     if(time>=5&&time<12){
+        greeting="GOOD MORNING";
+     }
+     else if(time>=12 && time<18){
+          greeting="GOOD AFTERNOON";
+     }else{
+          greeting="GOOD EVENING";
+     }
+     
+     document.getElementById("greeting").innerHTML = greeting;
+     </script>
+</body>
+</html>
